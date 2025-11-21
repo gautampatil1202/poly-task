@@ -1,0 +1,30 @@
+# Go
+backend-go/*.exe
+backend-go/*.exe~
+backend-go/*.dll
+backend-go/*.so
+backend-go/*.dylib
+# Note: go.sum should be committed
+
+# Java
+analytics-java/target/
+analytics-java/.classpath
+analytics-java/.project
+analytics-java/.settings/
+
+# Node
+frontend-ts/node_modules/
+frontend-ts/dist/
+frontend-ts/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
